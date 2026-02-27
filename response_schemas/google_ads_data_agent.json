@@ -1,0 +1,47 @@
+{
+  "agent_name": "Google Ads Data Agent",
+  "agent_id": "69a1aa65f0b6b0621c8ecb1a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "result": {
+      "campaigns": [
+        {
+          "campaign_name": "string",
+          "campaign_id": "string",
+          "status": "string",
+          "metrics_1_week": {
+            "sales": "number",
+            "roas": "number",
+            "cost": "number",
+            "impression_share": "number",
+            "impression_share_loss_budget": "number"
+          },
+          "metrics_2_week": {
+            "sales": "number",
+            "roas": "number",
+            "cost": "number",
+            "impression_share": "number",
+            "impression_share_loss_budget": "number"
+          },
+          "metrics_3_week": {
+            "sales": "number",
+            "roas": "number",
+            "cost": "number",
+            "impression_share": "number",
+            "impression_share_loss_budget": "number"
+          }
+        }
+      ],
+      "account_summary": {
+        "total_campaigns": "number",
+        "total_sales_1_week": "number",
+        "total_cost_1_week": "number",
+        "average_roas_1_week": "number",
+        "average_impression_share_loss_1_week": "number",
+        "data_quality_notes": "string"
+      }
+    }
+  }
+}

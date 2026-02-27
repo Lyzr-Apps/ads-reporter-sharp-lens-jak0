@@ -1,0 +1,35 @@
+{
+  "agent_name": "Budget Strategy Agent",
+  "agent_id": "69a1aaa163cead3f400eb193",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "result": {
+      "trend_analysis": {
+        "overview": "string",
+        "key_findings": ["string"],
+        "risk_areas": ["string"]
+      },
+      "recommendations": [
+        {
+          "campaign_name": "string",
+          "action": "string",
+          "current_budget": "number",
+          "recommended_budget": "number",
+          "budget_change_percent": "number",
+          "reasoning": "string",
+          "priority": "string",
+          "expected_impact": "string"
+        }
+      ],
+      "overall_strategy": {
+        "summary": "string",
+        "total_budget_change": "number",
+        "estimated_roas_improvement": "string",
+        "implementation_timeline": "string",
+        "next_review_date": "string"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "agent_name": "Campaign Optimizer Manager",
+  "agent_id": "69a1aabc826ad862d45158b2",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "response_schema": {
+    "result": {
+      "executive_summary": "string",
+      "performance_summary": {
+        "total_sales": "number",
+        "average_roas": "number",
+        "total_spend": "number",
+        "impression_share_lost": "number",
+        "trends": "string"
+      },
+      "campaign_data": [
+        {
+          "campaign_name": "string",
+          "status": "string",
+          "sales_1w": "number",
+          "sales_2w": "number",
+          "sales_3w": "number",
+          "roas_1w": "number",
+          "roas_2w": "number",
+          "roas_3w": "number",
+          "cost_1w": "number",
+          "cost_2w": "number",
+          "cost_3w": "number",
+          "impression_share_1w": "number",
+          "impression_share_loss_1w": "number"
+        }
+      ],
+      "trend_comparison": "string",
+      "reallocation_recommendations": [
+        {
+          "step_number": "number",
+          "campaign_name": "string",
+          "action": "string",
+          "current_budget": "number",
+          "recommended_budget": "number",
+          "expected_impact": "string",
+          "reasoning": "string"
+        }
+      ],
+      "report_generated_at": "string"
+    }
+  }
+}

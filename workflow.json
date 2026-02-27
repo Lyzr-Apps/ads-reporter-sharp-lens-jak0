@@ -1,0 +1,52 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Query",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "manager_agent",
+      "type": "Agent",
+      "label": "Campaign Optimizer Manager",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "google_ads_agent",
+      "type": "Agent",
+      "label": "Google Ads Data Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "budget_strategy_agent",
+      "type": "Agent",
+      "label": "Budget Strategy Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "output_node",
+      "type": "Output",
+      "label": "Campaign Report Output",
+      "nodeCategory": "end"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "manager_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "google_ads_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "budget_strategy_agent"
+    },
+    {
+      "source": "manager_agent",
+      "target": "output_node"
+    }
+  ]
+}

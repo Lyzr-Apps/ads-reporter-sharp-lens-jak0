@@ -1,0 +1,27 @@
+{
+  "agents": {
+    "Campaign Optimizer Manager": {
+      "agent_id": "69a1aabc826ad862d45158b2",
+      "agent_type": "manager",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "file_output": true,
+      "managed_agents": [
+        "69a1aa65f0b6b0621c8ecb1a",
+        "69a1aaa163cead3f400eb193"
+      ]
+    },
+    "Google Ads Data Agent": {
+      "agent_id": "69a1aa65f0b6b0621c8ecb1a",
+      "agent_type": "sub-agent",
+      "model": "gpt-4.1",
+      "provider": "openai"
+    },
+    "Budget Strategy Agent": {
+      "agent_id": "69a1aaa163cead3f400eb193",
+      "agent_type": "sub-agent",
+      "model": "claude-3-5-sonnet-latest",
+      "provider": "anthropic"
+    }
+  }
+}

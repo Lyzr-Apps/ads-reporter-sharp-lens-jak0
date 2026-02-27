@@ -1,0 +1,100 @@
+{
+  "agent_name": "Campaign Optimizer Manager",
+  "agent_id": "69a1aabc826ad862d45158b2",
+  "description": "Coordinates data retrieval and budget analysis sub-agents; aggregates raw metrics with strategic recommendations into a unified campaign report",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "executive_summary": "string",
+      "performance_summary": {
+        "total_sales": "number",
+        "average_roas": "number",
+        "total_spend": "number",
+        "impression_share_lost": "number",
+        "trends": "string"
+      },
+      "campaign_data": [
+        {
+          "campaign_name": "string",
+          "status": "string",
+          "sales_1w": "number",
+          "sales_2w": "number",
+          "sales_3w": "number",
+          "roas_1w": "number",
+          "roas_2w": "number",
+          "roas_3w": "number",
+          "cost_1w": "number",
+          "cost_2w": "number",
+          "cost_3w": "number",
+          "impression_share_1w": "number",
+          "impression_share_loss_1w": "number"
+        }
+      ],
+      "trend_comparison": "string",
+      "reallocation_recommendations": [
+        {
+          "step_number": "number",
+          "campaign_name": "string",
+          "action": "string",
+          "current_budget": "number",
+          "recommended_budget": "number",
+          "expected_impact": "string",
+          "reasoning": "string"
+        }
+      ],
+      "report_generated_at": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "executive_summary": "sample string",
+      "performance_summary": {
+        "total_sales": 0,
+        "average_roas": 0,
+        "total_spend": 0,
+        "impression_share_lost": 0,
+        "trends": "sample string"
+      },
+      "campaign_data": [
+        {
+          "campaign_name": "sample string",
+          "status": "sample string",
+          "sales_1w": 0,
+          "sales_2w": 0,
+          "sales_3w": 0,
+          "roas_1w": 0,
+          "roas_2w": 0,
+          "roas_3w": 0,
+          "cost_1w": 0,
+          "cost_2w": 0,
+          "cost_3w": 0,
+          "impression_share_1w": 0,
+          "impression_share_loss_1w": 0
+        }
+      ],
+      "trend_comparison": "sample string",
+      "reallocation_recommendations": [
+        {
+          "step_number": 0,
+          "campaign_name": "sample string",
+          "action": "sample string",
+          "current_budget": 0,
+          "recommended_budget": 0,
+          "expected_impact": "sample string",
+          "reasoning": "sample string"
+        }
+      ],
+      "report_generated_at": "sample string"
+    }
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
